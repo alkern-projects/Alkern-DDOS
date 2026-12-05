@@ -1,0 +1,19 @@
+{
+  "name": "alkern-ddos",
+  "version": "0.4.0",
+  "private": true,
+  "description": "Alkern-DDOS: NetScout Sightline DDoS dashboard, alerts, mitigations, traffic, inventory and reports (read-only, Web Services API)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alkern-projects/Alkern-DDOS.git"
+  }
+}
