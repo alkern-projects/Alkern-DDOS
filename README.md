@@ -78,3 +78,10 @@ report: both are refused. The key stays on the server. `npm test` runs the tests
 ## License
 
 MIT, see `LICENSE`. Not affiliated with NetScout; Sightline, Peakflow and Arbor are their trademarks.
+
+## Support
+This tool is free and open source. If it saves you some time, you can support the work here:
+
+[![Support me on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Alkern-F2A33A?logo=ko-fi&logoColor=white)](https://ko-fi.com/alkern)
+
+Contact: [LinkedIn](https://www.linkedin.com/in/kevinalkern) · [Ko-fi](https://ko-fi.com/alkern)
